@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="t d">
+<title id="t">My current focus in Python</title><desc id="d">Learning Data Engineering and Cybersecurity. Tools Python, SQL, PostgreSQL, Linux and Git. Interests Data platforms, Financial systems and Data security.</desc>
+<rect x="1" y="1" width="1198" height="268" rx="18" fill="#0b100d" stroke="#2f5639" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="48" rx="16" fill="#131e17"/><path d="M2 50H1198" stroke="#2b4635"/>
+<text x="29" y="30" font-family="monospace" font-size="18" font-weight="700" fill="#7af8a2">PY</text>
+<text x="75" y="30" font-family="monospace" font-size="16" fill="#c2dacc">profile.py</text>
+<text x="1168" y="30" font-family="monospace" font-size="15" text-anchor="end" fill="#6bad82">PYTHON</text>
+<path d="M69 76V240" stroke="#2c4434" stroke-width="1"/>
+<g font-family="monospace" font-size="19" fill="#63806c" text-anchor="end"><text x="49" y="94">1</text><text x="49" y="131">2</text><text x="49" y="168">3</text><text x="49" y="205">4</text><text x="49" y="242">5</text></g>
+<g font-family="monospace" font-size="21" xml:space="preserve">
+<text x="91" y="94" fill="#e0efe4"><tspan fill="#89d9ff">profile</tspan><tspan fill="#b2c5b7"> = </tspan><tspan fill="#f4d77c">{</tspan></text>
+<text x="91" y="131" fill="#e0efe4">    <tspan fill="#8de9a8">"learning"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Data Engineering", "Cybersecurity"</tspan><tspan fill="#b2c5b7">],</tspan></text>
+<text x="91" y="168" fill="#e0efe4">    <tspan fill="#8de9a8">"tools"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Python", "SQL", "PostgreSQL", "Linux", "Git"</tspan><tspan fill="#b2c5b7">],</tspan></text>
+<text x="91" y="205" fill="#e0efe4">    <tspan fill="#8de9a8">"interests"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Data platforms", "Financial systems", "Data security"</tspan><tspan fill="#b2c5b7">],</tspan></text>
+<text x="91" y="242" fill="#f4d77c">}</text></g>
+</svg>
