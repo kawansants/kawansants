@@ -9,8 +9,8 @@
 <g font-family="monospace" font-size="19" fill="#63806c" text-anchor="end"><text x="49" y="94">1</text><text x="49" y="131">2</text><text x="49" y="168">3</text><text x="49" y="205">4</text><text x="49" y="242">5</text></g>
 <g font-family="monospace" font-size="21" xml:space="preserve">
 <text x="91" y="94" fill="#e0efe4"><tspan fill="#89d9ff">profile</tspan><tspan fill="#b2c5b7"> = </tspan><tspan fill="#f4d77c">{</tspan></text>
-<text x="91" y="131" fill="#e0efe4">    <tspan fill="#8de9a8">"learning"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Data Engineering", "Cybersecurity"</tspan><tspan fill="#b2c5b7">],</tspan></text>
-<text x="91" y="168" fill="#e0efe4">    <tspan fill="#8de9a8">"tools"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Python", "SQL", "PostgreSQL", "Linux", "Git"</tspan><tspan fill="#b2c5b7">],</tspan></text>
-<text x="91" y="205" fill="#e0efe4">    <tspan fill="#8de9a8">"interests"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Data platforms", "Financial systems", "Data security"</tspan><tspan fill="#b2c5b7">],</tspan></text>
+<text x="143" y="131" fill="#e0efe4"><tspan fill="#8de9a8">"learning"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Data Engineering", "Cybersecurity"</tspan><tspan fill="#b2c5b7">],</tspan></text>
+<text x="143" y="168" fill="#e0efe4"><tspan fill="#8de9a8">"tools"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Python", "SQL", "PostgreSQL", "Linux", "Git"</tspan><tspan fill="#b2c5b7">],</tspan></text>
+<text x="143" y="205" fill="#e0efe4"><tspan fill="#8de9a8">"interests"</tspan><tspan fill="#b2c5b7">: [</tspan><tspan fill="#e7c98f">"Data platforms", "Financial systems", "Data security"</tspan><tspan fill="#b2c5b7">],</tspan></text>
 <text x="91" y="242" fill="#f4d77c">}</text></g>
 </svg>
