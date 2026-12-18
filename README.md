@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Kauã Santos, Data Engineering and Cybersecurity" width="100%"/>
-</div>
+
 
 ## About me
 
